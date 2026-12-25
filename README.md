@@ -14,8 +14,8 @@ In 1977 Mercedes-Benz added the **V123**. Extending the wheelbase by 630 mm made
 
 ## Installation
 
-1. [Download 900000123.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W123-Part-1/raw/refs/heads/main/production/900000123.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000123.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W123-Part-1/raw/refs/heads/main/production/900000123.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000123/workshopconfig.ini`.
 
 ## Vehicles

@@ -32,16 +32,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -70,11 +70,7 @@
         76.71,
         126.03,
         160.0
-      ],
-      "source": {
-        "main": "617b35fc5cf5314d7004daa9",
-        "lod1": "d8fdf7885daeff8b25dc819a"
-      }
+      ]
     },
     "w123_200_1980": {
       "name": "Mercedes-Benz 200 (W123)",
@@ -92,16 +88,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -130,11 +126,7 @@
         80.55,
         132.33,
         168.0
-      ],
-      "source": {
-        "main": "48eb14f52ec205045ba89d6d",
-        "lod1": "1f17aba742c5863a6261930b"
-      }
+      ]
     },
     "w123_200d_1976": {
       "name": "Mercedes-Benz 200 D (W123)",
@@ -152,16 +144,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -190,11 +182,7 @@
         62.33,
         102.4,
         130.0
-      ],
-      "source": {
-        "main": "da3f7c05fd884d9558df0e5e",
-        "lod1": "6df1566bbf729c3a7cdf44ae"
-      }
+      ]
     },
     "w123_200d_1979": {
       "name": "Mercedes-Benz 200 D (W123)",
@@ -212,16 +200,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -250,11 +238,7 @@
         64.73,
         106.34,
         135.0
-      ],
-      "source": {
-        "main": "e608b265d0ddc0ac6ded7826",
-        "lod1": "b8e9979d8f2b35c5c3420220"
-      }
+      ]
     },
     "w123_220d": {
       "name": "Mercedes-Benz 220 D (W123)",
@@ -272,16 +256,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -310,11 +294,7 @@
         64.73,
         106.34,
         135.0
-      ],
-      "source": {
-        "main": "88e62d36edd39fe75c855b89",
-        "lod1": "eddd12f9805400d6068a81b3"
-      }
+      ]
     },
     "w123_230": {
       "name": "Mercedes-Benz 230 (W123)",
@@ -332,16 +312,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -370,11 +350,7 @@
         81.51,
         133.9,
         170.0
-      ],
-      "source": {
-        "main": "0eabd075fc949314ebdd2603",
-        "lod1": "34a9d7f3d489ad8b237bbc02"
-      }
+      ]
     },
     "w123_230e": {
       "name": "Mercedes-Benz 230 E (W123)",
@@ -392,16 +368,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -430,11 +406,7 @@
         86.3,
         141.78,
         180.0
-      ],
-      "source": {
-        "main": "85a8c080bfd146b0392689fb",
-        "lod1": "34ed6ac456085e47d71feec7"
-      }
+      ]
     },
     "w123_230e_police": {
       "name": "Mercedes-Benz 230 E (W123) - Police",
@@ -452,14 +424,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$SIREN_POINT -0.45800 1.56400 -0.00650",
         "$SIREN_POINT 0.45800 1.56400 -0.00650",
         "$COUNTRY 39005",
@@ -478,11 +450,7 @@
         81.51,
         133.9,
         170.0
-      ],
-      "source": {
-        "main": "dff07936a62a48b35575683a",
-        "lod1": "411e747424a45f9ea9495369"
-      }
+      ]
     },
     "w123_240d_1976": {
       "name": "Mercedes-Benz 240 D (W123)",
@@ -500,16 +468,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -538,11 +506,7 @@
         59.48,
         97.18,
         138.0
-      ],
-      "source": {
-        "main": "96162b869882fc73a5d029df",
-        "lod1": "9fcfb69437f7a66f8175cbc3"
-      }
+      ]
     },
     "w123_240d_1978": {
       "name": "Mercedes-Benz 240 D (W123)",
@@ -560,16 +524,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -598,11 +562,7 @@
         61.64,
         100.7,
         143.0
-      ],
-      "source": {
-        "main": "c04a4ea4ede3ab1a54008dba",
-        "lod1": "acec87da9357428d8eb42cf1"
-      }
+      ]
     },
     "w123_250_1976": {
       "name": "Mercedes-Benz 250 (W123)",
@@ -620,16 +580,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -658,11 +618,7 @@
         83.9,
         137.84,
         175.0
-      ],
-      "source": {
-        "main": "db631a1edf582b31a72848e7",
-        "lod1": "57beb91c9e19afe8e0cc4267"
-      }
+      ]
     },
     "w123_250_1979": {
       "name": "Mercedes-Benz 250 (W123)",
@@ -680,16 +636,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -718,11 +674,7 @@
         87.26,
         143.36,
         182.0
-      ],
-      "source": {
-        "main": "98a9ddf3729a86f065445437",
-        "lod1": "9f1946a33a72dd7f3d309619"
-      }
+      ]
     },
     "w123_280": {
       "name": "Mercedes-Benz 280 (W123)",
@@ -740,16 +692,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -778,11 +730,7 @@
         91.1,
         149.66,
         190.0
-      ],
-      "source": {
-        "main": "13357974cbc4f96a7d8c2268",
-        "lod1": "b7d7b52bc22fcd7d1e3053ce"
-      }
+      ]
     },
     "w123_280e_1976": {
       "name": "Mercedes-Benz 280 E (W123)",
@@ -800,16 +748,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -838,11 +786,7 @@
         95.89,
         157.53,
         200.0
-      ],
-      "source": {
-        "main": "996ff6f83ab4dcf4c8bac556",
-        "lod1": "e880b6c5c6d299d5c83651be"
-      }
+      ]
     },
     "w123_280e_1978": {
       "name": "Mercedes-Benz 280 E (W123)",
@@ -860,16 +804,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -898,11 +842,7 @@
         95.89,
         157.53,
         200.0
-      ],
-      "source": {
-        "main": "162ed4855323250b05a4a3a7",
-        "lod1": "aa1480425649ee488473f101"
-      }
+      ]
     },
     "w123_280e_police": {
       "name": "Mercedes-Benz 280 E (W123) - Police",
@@ -921,14 +861,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$SIREN_POINT -0.45800 1.56400 -0.00650",
         "$SIREN_POINT 0.45800 1.56400 -0.00650",
         "$COUNTRY 39005",
@@ -946,11 +886,7 @@
         91.1,
         149.65,
         190.0
-      ],
-      "source": {
-        "main": "e1ac89d737aa2843d3080fe6",
-        "lod1": "d6b1a4ce8c8f706700a11dee"
-      }
+      ]
     },
     "w123_300d_1976": {
       "name": "Mercedes-Benz 300 D (W123)",
@@ -968,16 +904,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -1006,11 +942,7 @@
         70.96,
         116.58,
         148.0
-      ],
-      "source": {
-        "main": "535dcebe3e4beb77866118fb",
-        "lod1": "3cf86937ec306e4f921413ae"
-      }
+      ]
     },
     "w123_300d_1979": {
       "name": "Mercedes-Benz 300 D (W123)",
@@ -1028,16 +960,16 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.28050",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.28050",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.23350",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.23350",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.29350",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.29350",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.33050",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.33050",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.28750",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.28750",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.23350",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.23350",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.27250",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.27250",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.24450",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.24450",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.30850"
       ],
       "count": 16,
@@ -1066,11 +998,7 @@
         74.32,
         122.09,
         155.0
-      ],
-      "source": {
-        "main": "d79525eb6215d5b8369302ba",
-        "lod1": "3353279300a8add42c828540"
-      }
+      ]
     },
     "v123_240d": {
       "name": "Mercedes-Benz 240 D (V123)",
@@ -1088,16 +1016,16 @@
         "$RESOURCE_CAPACITY 7",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.59550",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.59550",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.54850",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.54850",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.60850",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.60850",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.64550",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.64550",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.60250",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.60250",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.54850",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.54850",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.58750",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.58750",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.55950",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.55950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.62350"
       ],
       "count": 16,
@@ -1126,11 +1054,7 @@
         66.16,
         108.7,
         138.0
-      ],
-      "source": {
-        "main": "9b406df28a1d84ccdae02057",
-        "lod1": "dc83c1f5574f920760af5215"
-      }
+      ]
     },
     "v123_250": {
       "name": "Mercedes-Benz 250 (V123)",
@@ -1148,16 +1072,16 @@
         "$RESOURCE_CAPACITY 7",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.59550",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.59550",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.54850",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.54850",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.60850",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.60850",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.64550",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.64550",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.60250",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.60250",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.54850",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.54850",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.58750",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.58750",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.55950",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.55950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.62350"
       ],
       "count": 16,
@@ -1186,11 +1110,7 @@
         83.9,
         137.84,
         175.0
-      ],
-      "source": {
-        "main": "b853e5a85e03bd051c14dd77",
-        "lod1": "3e6b68f23720f1c48ff3fca0"
-      }
+      ]
     },
     "v123_300d": {
       "name": "Mercedes-Benz 300 D (V123)",
@@ -1208,16 +1128,16 @@
         "$RESOURCE_CAPACITY 7",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.59550",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.59550",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.54850",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.54850",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.60850",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.60850",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.64550",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.64550",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.60250",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.60250",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.54850",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.54850",
+        "$LIGHT_BACKWARD -0.58800 0.66900 -2.58750",
+        "$LIGHT_BACKWARD 0.58800 0.66900 -2.58750",
+        "$LIGHT_BLINKER -0.76600 0.70900 -2.55950",
+        "$LIGHT_BLINKER 0.76600 0.70900 -2.55950",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43800 0.23500 -2.62350"
       ],
       "count": 16,
@@ -1246,11 +1166,7 @@
         71.92,
         118.15,
         150.0
-      ],
-      "source": {
-        "main": "22c09e084049cf7fdaadcb3c",
-        "lod1": "e667a2abfa179d8c14b96b7f"
-      }
+      ]
     },
     "vf123_300d_miesen_ambulance": {
       "name": "Mercedes-Benz 300 D (VF123) - Miesen Ambulance",
@@ -1268,14 +1184,14 @@
         "$RESOURCE_CAPACITY 1",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.59550",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.59550",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.54850",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.54850",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.60850",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.60850",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.64550",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.64550",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.60250",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.60250",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.54850",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.54850",
+        "$LIGHT_BACKWARD -0.73200 0.63100 -2.58750",
+        "$LIGHT_BACKWARD 0.73200 0.63100 -2.58750",
+        "$LIGHT_BLINKER -0.76600 0.70300 -2.55950",
+        "$LIGHT_BLINKER 0.76600 0.70300 -2.55950",
         "$SIREN_POINT -0.53900 2.08200 0.11750",
         "$SIREN_POINT 0.53900 2.08200 0.11750",
         "$SIREN_POINT 0.00000 2.08200 -2.27050",
@@ -1295,11 +1211,7 @@
         52.23,
         91.026,
         135
-      ],
-      "source": {
-        "main": "4eae9afc2f96eeb9803da52e",
-        "lod1": "ec58c77c28a7d2e136f0bca8"
-      }
+      ]
     },
     "vf123_240d_binz_ambulance": {
       "name": "Mercedes-Benz 240 D (VF123) - BINZ Ambulance",
@@ -1317,14 +1229,14 @@
         "$RESOURCE_CAPACITY 1",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.59550",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.59550",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.54850",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.54850",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.60850",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.60850",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.64550",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.64550",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.60250",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.60250",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.54850",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.54850",
+        "$LIGHT_BACKWARD -0.73200 0.63100 -2.58750",
+        "$LIGHT_BACKWARD 0.73200 0.63100 -2.58750",
+        "$LIGHT_BLINKER -0.76600 0.70300 -2.55950",
+        "$LIGHT_BLINKER 0.76600 0.70300 -2.55950",
         "$SIREN_POINT -0.53900 2.01600 0.11750",
         "$SIREN_POINT 0.53900 2.01600 0.11750",
         "$SIREN_POINT 0.00000 2.01600 -2.27050",
@@ -1344,11 +1256,7 @@
         56.04,
         91.55,
         130.0
-      ],
-      "source": {
-        "main": "297a1b6a05845db1c1006279",
-        "lod1": "709ef8f02ad9cf35ae4264f1"
-      }
+      ]
     },
     "vf123_240d_miesen_ambulance": {
       "name": "Mercedes-Benz 240 D (VF123) - Miesen Ambulance",
@@ -1366,14 +1274,14 @@
         "$RESOURCE_CAPACITY 1",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63600 0.69900 2.59550",
-        "$LIGHT_FORWARD 0.63600 0.69900 2.59550",
-        "$LIGHT_BLINKER -0.79700 0.70000 2.54850",
-        "$LIGHT_BLINKER 0.79700 0.70000 2.54850",
-        "$LIGHT_BACKWARD -0.56800 0.68400 -2.60850",
-        "$LIGHT_BACKWARD 0.56800 0.68400 -2.60850",
-        "$LIGHT_BLINKER -0.76400 0.68400 -2.64550",
-        "$LIGHT_BLINKER 0.76400 0.68400 -2.64550",
+        "$LIGHT_FORWARD -0.55200 0.68100 2.60250",
+        "$LIGHT_FORWARD 0.55200 0.68100 2.60250",
+        "$LIGHT_BLINKER -0.79400 0.68000 2.54850",
+        "$LIGHT_BLINKER 0.79400 0.68000 2.54850",
+        "$LIGHT_BACKWARD -0.73200 0.63100 -2.58750",
+        "$LIGHT_BACKWARD 0.73200 0.63100 -2.58750",
+        "$LIGHT_BLINKER -0.76600 0.70300 -2.55950",
+        "$LIGHT_BLINKER 0.76600 0.70300 -2.55950",
         "$SIREN_POINT -0.53900 2.08200 0.11750",
         "$SIREN_POINT 0.53900 2.08200 0.11750",
         "$SIREN_POINT 0.00000 2.08200 -2.27050",
@@ -1393,11 +1301,7 @@
         56.04,
         91.55,
         130.0
-      ],
-      "source": {
-        "main": "3e1e0e4a96c32fd058921ba9",
-        "lod1": "d242cccb8723a244b701814a"
-      }
+      ]
     }
   },
   "paints": {
