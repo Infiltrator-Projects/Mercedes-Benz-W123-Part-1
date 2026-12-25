@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz 123 series · Part 1](previewimage.png)
 
+## History
+
+Mercedes-Benz presented the new 123 series saloons in January 1976. Demand quickly outstripped supply. Waiting lists stretched beyond two years in some markets, and a lightly used car available immediately could command more than the factory price of a new one.
+
+Much of the engineering reflected lessons from the W116 S-Class. A stronger passenger cell, a revised safety steering column and double-wishbone front suspension were shared across a remarkably broad range. A taxi driver ordering a 200 D and a private buyer choosing a fuel-injected 280 E received the same basic body structure.
+
+In 1977 Mercedes-Benz added the **V123**. Extending the wheelbase by 630 mm made space for up to eight occupants in three rows. A related long chassis, the VF123, went to specialist coachbuilders. The Binz and Miesen ambulances in this collection show how that extra length could accommodate a stretcher and medical crew.
+
 ## Installation
 
 1. [Download 900000123.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W123-Part-1/raw/refs/heads/main/production/900000123.zip).
